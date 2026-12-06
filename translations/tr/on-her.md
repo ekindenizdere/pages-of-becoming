@@ -24,7 +24,7 @@ Ne asi, ne savaşçı.\
 Kafası hep karışık, ama her şeyi anlar.\
 Savrulmaya bırakır kendini, ama zeminsiz zemin hep sağlam ayaklarının altında.\
 Ne analitik bir kafası var, ne şiirsel.\
-O bir Ada Lovelace değil.
+Ada Lovelace olmadığı kesin.
 
 Makineye karşı isyan etmez, ama hiçbir zaman gönülden kucaklamaz onu.\
 Televizyonun pozisyonunu değiştirmek yerine kendi pozisyonunu değiştirir.\
