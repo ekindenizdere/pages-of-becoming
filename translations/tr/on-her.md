@@ -22,7 +22,7 @@ Hep sahip olmak istediği abinin rolünü küçük kardeşi üstlenir.\
 Hiçbir yeteneği yok, ama pek çok şeyde iyi.\
 Ne asi, ne savaşçı.\
 Kafası hep karışık, ama her şeyi anlar.\
-Savrulmaya bırakır kendini, ama temelsiz temel hep sağlam ayaklarının altında.\
+Savrulmaya bırakır kendini, ama zeminsiz zemin hep sağlam ayaklarının altında.\
 Ne analitik bir kafası var, ne şiirsel.\
 O bir Ada Lovelace değil.
 
