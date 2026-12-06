@@ -1,63 +1,107 @@
 [
-  { "en": "Don't think much. No one understood anything by thinking, except for Kant, maybe.",
+  {
+    "en": "Don't think much. No one understood anything by thinking, except for Kant, maybe.",
     "de": "Denk nicht viel nach. Niemand hat je etwas durch Denken verstanden, außer vielleicht Kant.",
-    "tr": "Çok düşünme. Kimse düşünerek bir şey anlamadı, belki Kant hariç." },
-  { "en": "No frontal attack on problems. Surround them to make them surrender.",
+    "tr": "Çok düşünme. Kimse düşünerek bir şey anlamadı, belki Kant hariç."
+  },
+  {
+    "en": "No frontal attack on problems. Surround them to make them surrender.",
     "de": "Kein Frontalangriff auf Probleme. Umzingle sie, bis sie sich ergeben.",
-    "tr": "Sorunlara cepheden saldırma. Teslim olmaları için onları kuşat." },
-  { "en": "When you complain about everyone, remember you belong to the category of everyone.",
+    "tr": "Sorunlara cepheden saldırma. Teslim olmaları için onları kuşat."
+  },
+  {
+    "en": "When you complain about everyone, remember you belong to the category of everyone.",
     "de": "Wenn du dich über alle beschwerst, denk daran, dass du zur Kategorie „alle“ gehörst.",
-    "tr": "Herkesten şikâyet ettiğinde, senin de “herkes” kategorisine dahil olduğunu unutma." },
-  { "en": "One must certainly have a nose for social context. Read the room, smell the room, lead the room (if appropriate).",
+    "tr": "Herkesten şikâyet ettiğinde, senin de “herkes” kategorisine dahil olduğunu unutma."
+  },
+  {
+    "en": "One must certainly have a nose for social context. Read the room, smell the room, lead the room (if appropriate).",
     "de": "Man braucht gewiss eine Nase für den sozialen Kontext. Den Raum lesen, den Raum riechen, den Raum führen (falls angebracht).",
-    "tr": "İnsanın sosyal bağlama karşı mutlaka bir burnu olmalı. Ortamı oku, ortamı kokla, ortamı yönet (uygunsa)." },
-  { "en": "Those who are only and always focused on themselves have no sense organs directed to the outside. They do not see or smell any room because their organs are overwhelmed by their own sounds and smells. A person who cannot get out of herself is an unhappy person.",
+    "tr": "İnsanın sosyal bağlama karşı mutlaka bir burnu olmalı. Ortamı oku, ortamı kokla, ortamı yönet (uygunsa)."
+  },
+  {
+    "en": "Those who are only and always focused on themselves have no sense organs directed to the outside. They do not see or smell any room because their organs are overwhelmed by their own sounds and smells. A person who cannot get out of herself is an unhappy person.",
     "de": "Wer nur und immer auf sich selbst fixiert ist, hat keine Sinnesorgane, die nach außen gerichtet sind. Er sieht und riecht keinen Raum, weil seine Organe von den eigenen Geräuschen und Gerüchen überwältigt sind. Ein Mensch, der nicht aus sich herauskommt, ist ein unglücklicher Mensch.",
-    "tr": "Yalnızca ve her zaman kendine odaklananların dışarıya yönelik duyu organları yoktur. Hiçbir ortamı görmez, koklamazlar, çünkü organları kendi sesleri ve kokularıyla dolup taşmıştır. Kendinden dışarı çıkamayan insan mutsuz bir insandır." },
-  { "en": "Most people die spiritually before they die physically. And still, most people never get born spiritually. Avoid dead people.",
+    "tr": "Yalnızca ve her zaman kendine odaklananların dışarıya yönelik duyu organları yoktur. Hiçbir ortamı görmez, koklamazlar, çünkü organları kendi sesleri ve kokularıyla dolup taşmıştır. Kendinden dışarı çıkamayan insan mutsuz bir insandır."
+  },
+  {
+    "en": "Most people die spiritually before they die physically. And still, most people never get born spiritually. Avoid dead people.",
     "de": "Die meisten Menschen sterben geistig, bevor sie körperlich sterben. Und doch werden die meisten geistig nie geboren. Meide Tote.",
-    "tr": "Çoğu insan bedenen ölmeden önce ruhen ölür. Üstelik çoğu insan ruhen hiç doğmaz. Ölülerden uzak dur." },
-  { "en": "The present is dimensionless and durationless. It has no KPIs. It is a paradox. It is. It cannot be located, but it is. It can be slowed down. It can be hurried up. But it does not have a duration. It does not end. You are always in the present. But the present does not exist. You exist in the present. You exist only to turn the future into the past. But you exist in the present. The present is, but it does not exist.",
+    "tr": "Çoğu insan bedenen ölmeden önce ruhen ölür. Üstelik çoğu insan ruhen hiç doğmaz. Ölülerden uzak dur."
+  },
+  {
+    "en": "The present is dimensionless and durationless. It has no KPIs. It is a paradox. It is. It cannot be located, but it is. It can be slowed down. It can be hurried up. But it does not have a duration. It does not end. You are always in the present. But the present does not exist. You exist in the present. You exist only to turn the future into the past. But you exist in the present. The present is, but it does not exist.",
     "de": "Die Gegenwart ist dimensionslos und dauerlos. Sie hat keine KPIs. Sie ist ein Paradox. Sie ist. Sie lässt sich nicht verorten, aber sie ist. Sie kann verlangsamt werden. Sie kann beschleunigt werden. Aber sie hat keine Dauer. Sie endet nicht. Du bist immer in der Gegenwart. Aber die Gegenwart existiert nicht. Du existierst in der Gegenwart. Du existierst nur, um die Zukunft in Vergangenheit zu verwandeln. Aber du existierst in der Gegenwart. Die Gegenwart ist, aber sie existiert nicht.",
-    "tr": "Şimdi boyutsuz ve süresizdir. KPI'ları yoktur. Bir paradokstur. Şimdi, olandır. Konumlandırılamaz, ama olandır. Yavaşlatılabilir. Hızlandırılabilir. Ama bir süresi yoktur. Bitmez. Her zaman şimdidesin. Ama şimdi var olmaz. Sen şimdide var olursun. Yalnızca geleceği geçmişe çevirmek için var olursun. Ama şimdide var olursun. Şimdi olandır, ama var olmaz." },
-  { "en": "Do not lose your head. You will notice its absence.",
-    "de": "Verlier nicht den Kopf. Du wirst sein Fehlen bemerken.",
-    "tr": "Kafanı kaybetme. Yokluğunu fark edersin." },
-  { "en": "Do not decide for people. Do not try to save people. Have their back. That's it.",
+    "tr": "Şimdi boyutsuz ve süresizdir. KPI'ları yoktur. Bir paradokstur. Şimdi, olandır. Konumlandırılamaz, ama olandır. Yavaşlatılabilir. Hızlandırılabilir. Ama bir süresi yoktur. Bitmez. Her zaman şimdidesin. Ama şimdi var olmaz. Sen şimdide var olursun. Yalnızca geleceği geçmişe çevirmek için var olursun. Ama şimdide var olursun. Şimdi olandır, ama var olmaz."
+  },
+  {
+    "en": "Do not lose your head. You will notice its absence. But also don't stay in your head too much. You will notice its weight.",
+    "de": "Verlier nicht den Kopf. Du wirst sein Fehlen bemerken. Aber bleib auch nicht zu sehr in deinem Kopf. Du wirst sein Gewicht bemerken.",
+    "tr": "Kafanı kaybetme. Yokluğunu fark edersin. Ama kafanın içinde de fazla kalma. Ağırlığını fark edersin.",
+    "note": {
+      "en": "The last two sentences: Daniel Cracau.",
+      "de": "Die letzten beiden Sätze: Daniel Cracau.",
+      "tr": "Son iki cümle: Daniel Cracau."
+    }
+  },
+  {
+    "en": "Do not decide for people. Do not try to save people. Have their back. That's it.",
     "de": "Entscheide nicht für andere. Versuch nicht, andere zu retten. Halte ihnen den Rücken frei. Das ist alles.",
-    "tr": "İnsanlar adına karar verme. İnsanları kurtarmaya çalışma. Arkalarında dur. Hepsi bu." },
-  { "en": "Being Dionysus is fine. But do not underestimate Apollo. You can always be dynamite. Be a man sometimes.",
+    "tr": "İnsanlar adına karar verme. İnsanları kurtarmaya çalışma. Arkalarında dur. Hepsi bu."
+  },
+  {
+    "en": "Being Dionysus is fine. But do not underestimate Apollo. You can always be dynamite. Be a man sometimes.",
     "de": "Dionysos zu sein ist in Ordnung. Aber unterschätze Apollo nicht. Dynamit sein kannst du immer. Sei manchmal ein Mensch.",
     "tr": "Dionysos olmak güzel. Ama Apollon'u hafife alma. Dinamit olabilirsin her zaman. Bazen de insan ol.",
     "note": {
       "en": "Apollo and Dionysus: Friedrich Nietzsche, *The Birth of Tragedy* (1872). “I am no man, I am dynamite”: Nietzsche, *Ecce Homo* (1888), “Why I Am a Destiny,” §1.",
       "de": "Apollo und Dionysos: Friedrich Nietzsche, *Die Geburt der Tragödie* (1872). „Ich bin kein Mensch, ich bin Dynamit“: Nietzsche, *Ecce homo* (1888), „Warum ich ein Schicksal bin“, §1.",
-      "tr": "Apollon ve Dionysos: Friedrich Nietzsche, *Tragedyanın Doğuşu* (1872). “Ben insan değilim, dinamitim”: Nietzsche, *Ecce Homo* (1888), “Neden Bir Yazgıyım”, §1." } },
-  { "en": "Others are better than you at what you do. Accept it. Rejoice in it.",
+      "tr": "Apollon ve Dionysos: Friedrich Nietzsche, *Tragedyanın Doğuşu* (1872). “Ben insan değilim, dinamitim”: Nietzsche, *Ecce Homo* (1888), “Neden Bir Yazgıyım”, §1."
+    }
+  },
+  {
+    "en": "Others are better than you at what you do. Accept it. Rejoice in it.",
     "de": "Andere sind besser als du in dem, was du tust. Akzeptiere es. Freu dich darüber.",
-    "tr": "Başkaları senin yaptığın işte senden daha iyidir. Kabullen. Buna sevin." },
-  { "en": "Calm down, and then calm down some more, until you cannot calm down any further. Then you will reach the ground. Stand up. Feel the ground firm under your feet. All is well.",
+    "tr": "Başkaları senin yaptığın işte senden daha iyidir. Kabullen. Buna sevin."
+  },
+  {
+    "en": "Calm down, and then calm down some more, until you cannot calm down any further. Then you will reach the ground. Stand up. Feel the ground firm under your feet. All is well.",
     "de": "Komm zur Ruhe, und dann noch mehr, bis es nicht mehr ruhiger geht. Dann erreichst du den Boden. Steh auf. Spür den Boden fest unter deinen Füßen. Alles ist gut.",
-    "tr": "Sakinleş, sonra biraz daha sakinleş, ta ki daha fazla sakinleşemeyene kadar. O zaman zemine ulaşırsın. Ayağa kalk. Zemini ayaklarının altında sağlam hisset. Her şey yolunda." },
-  { "en": "Is it a talent to be a social chameleon? Is it a character deficit? Is it a side effect of adaptability? A wisdom in the absence of self-monitoring? And cheating in its presence?",
+    "tr": "Sakinleş, sonra biraz daha sakinleş, ta ki daha fazla sakinleşemeyene kadar. O zaman zemine ulaşırsın. Ayağa kalk. Zemini ayaklarının altında sağlam hisset. Her şey yolunda."
+  },
+  {
+    "en": "Is it a talent to be a social chameleon? Is it a character deficit? Is it a side effect of adaptability? A wisdom in the absence of self-monitoring? And cheating in its presence?",
     "de": "Ist es ein Talent, ein soziales Chamäleon zu sein? Ist es ein Charaktermangel? Ist es eine Nebenwirkung von Anpassungsfähigkeit? Eine Weisheit, wenn keine Selbstbeobachtung im Spiel ist? Und Schummelei, wenn sie es ist?",
-    "tr": "Sosyal bir bukalemun olmak bir yetenek mi? Bir karakter kusuru mu? Uyum yeteneğinin bir yan etkisi mi? Öz-gözlem yokken bir bilgelik mi? Varken de bir hile mi?" },
-  { "en": "When you face time itself, it may feel paralyzing. It just takes some time getting used to.",
+    "tr": "Sosyal bir bukalemun olmak bir yetenek mi? Bir karakter kusuru mu? Uyum yeteneğinin bir yan etkisi mi? Öz-gözlem yokken bir bilgelik mi? Varken de bir hile mi?"
+  },
+  {
+    "en": "When you face time itself, it may feel paralyzing. It just takes some time getting used to.",
     "de": "Wenn du der Zeit selbst gegenüberstehst, kann sich das lähmend anfühlen. Es braucht einfach etwas Zeit, sich daran zu gewöhnen.",
-    "tr": "Zamanın kendisiyle yüz yüze geldiğinde bu felç edici gelebilir. Alışmak sadece biraz zaman alır." },
-  { "en": "Sometimes when there is no solution, it might be because there is no problem.",
+    "tr": "Zamanın kendisiyle yüz yüze geldiğinde bu felç edici gelebilir. Alışmak sadece biraz zaman alır."
+  },
+  {
+    "en": "Sometimes when there is no solution, it might be because there is no problem.",
     "de": "Wenn es keine Lösung gibt, liegt es manchmal vielleicht daran, dass es kein Problem gibt.",
-    "tr": "Bazen çözüm yoksa, bunun nedeni sorun olmaması olabilir." },
-  { "en": "Everyone is human. Some exercise their humanness more than others. Some turn themselves into LLMs.",
+    "tr": "Bazen çözüm yoksa, bunun nedeni sorun olmaması olabilir."
+  },
+  {
+    "en": "Everyone is human. Some exercise their humanness more than others. Some turn themselves into LLMs.",
     "de": "Alle sind Menschen. Manche üben ihr Menschsein mehr aus als andere. Manche machen sich selbst zu LLMs.",
-    "tr": "Herkes insandır. Bazıları insanlığını diğerlerinden daha çok yaşar. Bazıları kendini bir LLM'e dönüştürür." },
-  { "en": "They talk about reaching your full potential as if it is a static entity. Potential is a growing or shrinking field.",
+    "tr": "Herkes insandır. Bazıları insanlığını diğerlerinden daha çok yaşar. Bazıları kendini bir LLM'e dönüştürür."
+  },
+  {
+    "en": "They talk about reaching your full potential as if it is a static entity. Potential is a growing or shrinking field.",
     "de": "Man spricht davon, sein volles Potenzial zu erreichen, als wäre es eine statische Größe. Potenzial ist ein Feld, das wächst oder schrumpft.",
-    "tr": "Tam potansiyeline ulaşmaktan sanki durağan bir şeymiş gibi söz ediyorlar. Potansiyel büyüyen ya da küçülen bir alandır." },
-  { "en": "If I thought, I would never jump. I jump first and then think. When I think before jumping, I deal with assumptions. When I jump before thinking, I deal with reality.",
+    "tr": "Tam potansiyeline ulaşmaktan sanki durağan bir şeymiş gibi söz ediyorlar. Potansiyel büyüyen ya da küçülen bir alandır."
+  },
+  {
+    "en": "If I thought, I would never jump. I jump first and then think. When I think before jumping, I deal with assumptions. When I jump before thinking, I deal with reality.",
     "de": "Würde ich nachdenken, würde ich nie springen. Ich springe zuerst und denke dann. Wenn ich vor dem Sprung denke, habe ich es mit Annahmen zu tun. Wenn ich vor dem Denken springe, mit der Wirklichkeit.",
-    "tr": "Düşünsem asla atlamazdım. Önce atlarım, sonra düşünürüm. Atlamadan önce düşündüğümde varsayımlarla uğraşırım. Düşünmeden önce atladığımda gerçeklikle." },
-  { "en": "Thoughts reinforce fiction, actions reinforce reality.",
+    "tr": "Düşünsem asla atlamazdım. Önce atlarım, sonra düşünürüm. Atlamadan önce düşündüğümde varsayımlarla uğraşırım. Düşünmeden önce atladığımda gerçeklikle."
+  },
+  {
+    "en": "Thoughts reinforce fiction, actions reinforce reality.",
     "de": "Gedanken verstärken die Fiktion, Handlungen verstärken die Wirklichkeit.",
-    "tr": "Düşünceler kurguyu, eylemler gerçekliği pekiştirir." }
+    "tr": "Düşünceler kurguyu, eylemler gerçekliği pekiştirir."
+  }
 ]
