@@ -99,6 +99,9 @@ export const PEOPLE = [
   ['baker', 'David Baker', '(?:David )?Baker'],
   ['spencer-brown', 'George Spencer-Brown', 'Spencer-Brown'],
   ['kierkegaard', 'Søren Kierkegaard', '(?:Søren )?Kierkegaard'],
+  ['schopenhauer', 'Arthur Schopenhauer', '(?:Arthur )?Schopenhauer'],
+  ['nietzsche', 'Friedrich Nietzsche', '(?:Friedrich )?Nietzsche'],
+  ['lovelace', 'Ada Lovelace', '(?:Ada )?Lovelace'],
 ];
 // German adds a genitive -s (Varelas); Turkish suffixes come after an apostrophe and are left out.
 export const personPattern = (rx, lang) => (lang === 'de' ? `(?:${rx})s?` : rx);
@@ -111,7 +114,7 @@ export const ITALIC_TERMS = [
   'Discours de la méthode', 'Yöntem Üzerine Konuşma', 'Principles of Philosophy', 'Prinzipien der Philosophie', 'Felsefenin İlkeleri',
   'Faust I', 'Faust II', 'Faust', 'epoche', 'Epoché', 'epoché', 'In nuce', 'in nuce', 'taṇhā', 'μεταβάλλον ἀναπαύεται',
   'Nur die Fragen, die im Prinzip unentscheidbar sind, können wir entscheiden',
-  'Pride and Prejudice', 'Stolz und Vorurteil', 'Aşk ve Gurur', 'Highway 61 Revisited', 'Ecce Homo', 'Ecce homo', 'The Birth of Tragedy',
+  'Pride and Prejudice', 'Stolz und Vorurteil', 'Aşk ve Gurur', 'Highway 61 Revisited', 'Ecce Homo', 'Ecce homo', 'The Birth of Tragedy', 'The World as Will and Representation', 'Die Welt als Wille und Vorstellung', 'İstenç ve Tasarım Olarak Dünya', 'Parerga and Paralipomena', 'Parerga und Paralipomena',
 ];
 // A word talked about as a word (by piece and language)
 export const WORD_AS_WORD = {
