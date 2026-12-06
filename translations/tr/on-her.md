@@ -9,28 +9,28 @@ keywords: ["o", "ne", "ne de"]
 ---
 
 Kendisiyle görülecek hesabı herkes kadar var.\
-Ne bir erdem timsali ne de eğitimli bir hayduttur.[^1]\
-“İnciler ve domuzlar” ondan uzaktır[^2] (ne incelikliler sahiplenir onu ne de düşkünler).\
-Ne Mr. Darcy kadar gururludur ne de Jane kadar iyi huylu.[^3]\
-Ne Mr. Jones kadar çok okumuştur[^4] ne de Schopenhauer kadar dar okumuş.[^S]\
-Ne bir kedi kadar zariftir ne de bir köpek kadar sadık.\
-Siyah oje sürer, ama mavi gökyüzünü bekler.
+Ne erdem timsali, ne eğitimli bir haydut.[^1]\
+“İnciler ve domuzlar” uzak ondan[^2] (ne incelikliler sahiplenir onu, ne düşkünler).\
+Ne Mr. Darcy kadar gururlu, ne Jane kadar iyi huylu.[^3]\
+Ne Mr. Jones kadar çok okumuş,[^4] ne Schopenhauer kadar dar.[^S]\
+Ne kedi kadar zarif, ne köpek kadar sadık.\
+Siyah oje sürüyor, ama mavi gökyüzünü bekliyor.
 
-Annesinin yemeklerini sever, babasının sesini duyunca mutlu olur.\
-Hep bir abisi olsun istedi, ama şimdi küçük kardeşi bu göreve talip oluyor.\
-İşler hep istediği gibi gitmedi, ama evrenin hep dinlediğini ve verdiğini hisseder.\
-Hiçbir yeteneği yoktur, ama bir ya da birkaç şeyde iyidir.\
-Ne asidir ne de savaşçı.\
-Sürekli kafası karışıktır, ama her şeyi anlar.\
-Kendini savrulmaya bırakır, ama temelsiz temel ayaklarının altında hep sağlamdır.\
-Ne analitik bir zihni vardır ne de şiirsel bir zihni.\
-O bir Ada Lovelace değildir.
+Annesinin yemeklerine bayılıyor, babasının sesini duyunca seviniyor.\
+Hep bir abisi olsun istedi, şimdi küçük kardeşi üstleniyor o görevi.\
+İşler hep istediği gibi gitmedi, ama evrenin hep dinlediğini, hep verdiğini hissediyor.\
+Hiçbir yeteneği yok, ama bir iki şeyde iyi.\
+Ne asi, ne savaşçı.\
+Kafası hep karışık, ama her şeyi anlıyor.\
+Savrulmaya bırakıyor kendini, ama temelsiz temel hep sağlam ayaklarının altında.\
+Ne analitik bir kafası var, ne şiirsel.\
+Ada Lovelace değil o.
 
-Makineye karşı öfkeyle başkaldırmaz, ama onu asla gönülden de kucaklamaz.\
-Televizyonun yerini değiştireceğine kendi yerini değiştirir.\
-Çoğu zaman birden çok gerçekliği aynı anda aklında tutar.\
-Kendi kendinin tamamlayıcısıdır.[^5]\
-Düşünceleri bir “yoksa?” ile biter.
+Makineye karşı isyan etmiyor, ama hiçbir zaman gönülden kucaklamayacak onu.\
+Televizyonun yerini değiştireceğine kendi yerini değiştiriyor.\
+Çoğu zaman birkaç gerçekliği birden aklında tutuyor.\
+Kendi kendinin tamamlayıcısı.[^5]\
+Düşünceleri bir “yoksa?” ile bitiyor.
 
 [^1]: Eğitimli haydut: ahlak kurallarını bilen ve onları uygulamamayı seçen kişi.
 
