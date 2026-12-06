@@ -10,26 +10,26 @@ keywords: ["sie", "weder", "noch"]
 
 Sie hat mit sich selbst so viele Hühnchen zu rupfen wie jeder andere auch.\
 Sie ist weder ein Ausbund an Tugend noch ein gebildeter Schurke.[^1]\
-„Perlen und Säue“ sind ihr fremd[^2] (beansprucht weder von den Feinsinnigen noch von den Verkommenen).\
+„Perlen und Säue“ sind ihr fremd[^2] (weder die Feinen noch die Gemeinen reklamieren sie für sich).\
 Sie ist weder so stolz wie Mr. Darcy noch so gutmütig wie Jane.[^3]\
-Sie ist weder so belesen wie Mr. Jones[^4] noch so einseitig belesen wie Schopenhauer.[^S]\
+Sie ist weder so belesen wie Mr. Jones[^4] noch so wählerisch im Lesen wie Schopenhauer.[^S]\
 Sie ist weder so elegant wie eine Katze noch so treu wie ein Hund.\
-Sie trägt schwarzen Nagellack, aber wartet auf den blauen Himmel.
+Sie trägt schwarzen Nagellack und wartet doch auf den blauen Himmel.
 
-Sie liebt das Essen ihrer Mutter und freut sich, wenn sie die Stimme ihres Vaters hört.\
+Sie liebt, was ihre Mutter kocht, und freut sich über die Stimme ihres Vaters.\
 Sie wollte immer einen großen Bruder, doch jetzt wächst ihr jüngerer Bruder in diese Aufgabe hinein.\
 Nicht immer lief alles nach ihrem Willen, aber sie spürt, dass das Universum immer zuhört und liefert.\
-Sie hat keine Talente, ist aber in einer oder mehreren Sachen gut.\
+Sie hat keine Talente, ist aber in einem oder mehreren Dingen gut.\
 Sie ist weder Rebellin noch Kämpferin.\
-Sie ist dauerhaft verwirrt, versteht aber alle Dinge.\
-Sie lässt sich ins Wanken bringen, doch der grundlose Grund ist immer fest unter ihren Füßen.\
+Sie ist ständig verwirrt und versteht doch alles.\
+Sie lässt sich ins Wanken bringen, doch der grundlose Grund bleibt immer fest unter ihren Füßen.\
 Sie hat weder einen analytischen noch einen poetischen Verstand.\
 Sie ist keine Ada Lovelace.
 
-Sie wütet nicht gegen die Maschine, wird sie aber nie von ganzem Herzen annehmen.\
+Sie rebelliert nicht gegen die Maschine, wird sie aber nie ganz ins Herz schließen.\
 Sie ändert ihre Position, statt den Fernseher umzustellen.\
-Sie hält öfter als nicht mehrere Wirklichkeiten zugleich für möglich.\
-Sie ist ihre eigene Ergänzung.[^5]\
+Meistens hält sie mehrere Wirklichkeiten zugleich im Kopf.\
+Sie ergänzt sich selbst.[^5]\
 Ihre Gedanken enden mit einem „oder?“
 
 [^1]: Gebildeter Schurke: jemand, der den Moralkodex kennt und sich entscheidet, ihn nicht anzuwenden.
