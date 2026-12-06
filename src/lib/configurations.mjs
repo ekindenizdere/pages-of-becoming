@@ -111,6 +111,7 @@ export const ITALIC_TERMS = [
   'Discours de la méthode', 'Yöntem Üzerine Konuşma', 'Principles of Philosophy', 'Prinzipien der Philosophie', 'Felsefenin İlkeleri',
   'Faust I', 'Faust II', 'Faust', 'epoche', 'Epoché', 'epoché', 'In nuce', 'in nuce', 'taṇhā', 'μεταβάλλον ἀναπαύεται',
   'Nur die Fragen, die im Prinzip unentscheidbar sind, können wir entscheiden',
+  'Pride and Prejudice', 'Stolz und Vorurteil', 'Aşk ve Gurur', 'Highway 61 Revisited', 'Ecce Homo', 'Ecce homo', 'The Birth of Tragedy',
 ];
 // A word talked about as a word (by piece and language)
 export const WORD_AS_WORD = {

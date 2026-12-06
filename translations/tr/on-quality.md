@@ -2,7 +2,7 @@
 title: "Nitelik Üzerine"
 kind: opinion
 status: upcoming
-order: 7
+order: 8
 lang: tr
 source: on-quality
 ---

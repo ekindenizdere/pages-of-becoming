@@ -2,5 +2,5 @@
 title: "On Systemic Solutions"
 kind: opinion
 status: upcoming
-order: 9
+order: 10
 ---
