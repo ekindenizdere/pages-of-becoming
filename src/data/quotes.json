@@ -2,6 +2,14 @@
   "_readme": "Commonplace database. Fields: author, work, year (of the work), text; optional page (kept for reference, never displayed), note, show:false (kept but never displayed). The About page draws a random handful of the shorter entries on every visit. Order does not matter.",
   "quotes": [
     {
+      "author": "Seneca",
+      "work": "Hercules Furens",
+      "year": "1st century AD",
+      "text": "What was hard to endure is sweet to remember.",
+      "page": "656–657",
+      "note": "Quae fuit durum pati, meminisse dulce est. Page holds the line numbers."
+    },
+    {
       "author": "Francisco J. Varela",
       "work": null,
       "year": "1987",
