@@ -98,6 +98,7 @@ export const PEOPLE = [
   ['jumper', 'John Jumper', '(?:John )?Jumper'],
   ['baker', 'David Baker', '(?:David )?Baker'],
   ['spencer-brown', 'George Spencer-Brown', 'Spencer-Brown'],
+  ['kierkegaard', 'Søren Kierkegaard', '(?:Søren )?Kierkegaard'],
 ];
 // German adds a genitive -s (Varelas); Turkish suffixes come after an apostrophe and are left out.
 export const personPattern = (rx, lang) => (lang === 'de' ? `(?:${rx})s?` : rx);
