@@ -1,0 +1,54 @@
+---
+// Aphorisms of Becoming: Ekin's own short lines, kept apart from the quotes of others on the About page.
+// One list in src/data/aphorisms.json, newest last; each entry: { "en": "…", "de": "…", "tr": "…" }.
+// A missing translation falls back to the English. Each line has its own anchor (#a-07) so it can be linked.
+import Base from '../layouts/Base.astro';
+import { url } from '../lib';
+import { homeText, type Lang } from '../home-text';
+import aphorisms from '../data/aphorisms.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = homeText[lang];
+const items = (aphorisms as Record<string, string>[]).map((a, i) => ({ n: i + 1, text: a[lang] ?? a.en, original: !a[lang] && lang !== 'en' }));
+const langs = (['en', 'de', 'tr'] as const).map((l) => ({ lang: l, href: url(l === 'en' ? 'aphorisms/' : `${l}/aphorisms/`) }));
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<Base title={t.aphorismsTitle} lang={lang} langs={langs} current="aphorisms">
+  <h1 class="page-title">{t.aphorismsTitle}</h1>
+  {items.length === 0 ? (
+    <p class="aph-empty">{t.aphorismsEmpty}</p>
+  ) : (
+    <ol class="aph">
+      {items.map((it) => (
+        <li id={`a-${pad(it.n)}`}>
+          <a class="label" href={`#a-${pad(it.n)}`}>( {pad(it.n)} )</a>
+          <p class="t" lang={it.original ? 'en' : undefined}>{it.text}</p>
+        </li>
+      ))}
+    </ol>
+  )}
+</Base>
+
+<style>
+  .aph { list-style: none; padding: 0; margin: 0; border-top: var(--line) solid var(--rule); }
+  .aph li {
+    display: grid; grid-template-columns: 3.5rem 1fr; gap: var(--space-4); align-items: baseline;
+    padding: var(--space-6) 0; border-bottom: var(--line) solid var(--rule);
+  }
+  .aph .label { text-decoration: none; }
+  .aph .label:hover { color: var(--text); }
+  .aph .t {
+    margin: 0; max-width: var(--measure);
+    font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--step-2); line-height: 1.2;
+  }
+  .aph li:target .t { background: linear-gradient(transparent 62%, var(--blue) 62%); }
+  .aph-empty {
+    font-family: var(--font-reading); font-style: italic; font-size: var(--step-1); color: var(--grey-500);
+    margin: 0; padding-block: var(--space-5); border-top: var(--line) solid var(--rule); border-bottom: var(--line) solid var(--rule);
+  }
+  @media (max-width: 40rem) {
+    .aph li { grid-template-columns: 2.25rem 1fr; padding: var(--space-5) 0; }
+    .aph .t { font-size: var(--step-1); }
+  }
+</style>
