@@ -12,14 +12,14 @@ Kendisiyle görecek hesabı var, herkes kadar.\
 Ne erdem timsali, ne eğitimli bir haydut.[^1]\
 “İnciler ve domuzlar” ondan uzak;[^2] ne seçkinler sahip çıkar ona, ne ayaktakımı.\
 Ne Bay Darcy kadar gururlu, ne Jane kadar iyi huylu.[^3]\
-Ne Bay Jones kadar okumuş yazmış,[^4] ne Schopenhauer kadar seçici okur.[^S]\
+Ne Bay Jones kadar çok okumuş,[^4] ne Schopenhauer kadar az ve öz.[^S]\
 Ne bir kedi kadar zarif, ne bir köpek kadar sadık.\
 Siyah oje sürer, ama mavi gökyüzünü bekler.
 
 Annesinin yemeklerine bayılır, babasının sesini duyunca sevinir.\
-Hep bir abisi olsun istedi; o rolü şimdi küçük kardeşi üstleniyor.\
-İşler hep istediği gibi gitmedi, ama evrenden hep dilediğini aldı.\
-Hiçbir yeteneği yok, ama bir şeyde, belki birkaçında iyi.\
+Hep sahip olmak istediği abinin rolünü küçük kardeşi üstlenir.\
+İşler hep istediği gibi gitmez, ama evrenden hep dilediğini alır.\
+Hiçbir yeteneği yok, ama pek çok şeyde iyi.\
 Ne asi, ne savaşçı.\
 Kafası hep karışık, ama her şeyi anlar.\
 Savrulmaya bırakır kendini, ama temelsiz temel hep sağlam ayaklarının altında.\
