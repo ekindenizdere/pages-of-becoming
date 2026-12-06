@@ -38,6 +38,6 @@ Her thoughts close with an “or?”
 
 [^4]: Bob Dylan, “Ballad of a Thin Man” (Highway 61 Revisited, 1965).
 
-[^S]: Schopenhauer kept his canon narrow on purpose. In the preface to the first edition of The World as Will and Representation (1819), the only philosophy he presupposes a thorough knowledge of is Kant’s; beyond that, he hopes his reader has spent time with Plato and with the Upanishads. In Parerga and Paralipomena (1851), vol. 2, ch. 22, “On Thinking for Oneself,” he writes that reading means thinking with someone else’s head instead of one’s own.
+[^S]: Schopenhauer kept his canon narrow on purpose. In the preface to the first edition of The World as Will and Representation (1819), the only philosophy he presupposes a thorough knowledge of is Kant’s; beyond that, he hopes his reader has spent time with Plato and with the Upanishads.
 
 [^5]: After Friedrich Nietzsche, Ecce Homo (1888).

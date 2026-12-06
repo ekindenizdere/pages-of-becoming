@@ -40,6 +40,6 @@ Ihre Gedanken enden mit einem „oder?“
 
 [^4]: Bob Dylan, „Ballad of a Thin Man“ (Highway 61 Revisited, 1965).
 
-[^S]: Schopenhauer hielt seinen Kanon bewusst schmal. In der Vorrede zur ersten Auflage von Die Welt als Wille und Vorstellung (1819) setzt er als einzige Philosophie die gründliche Kenntnis Kants voraus; darüber hinaus wünscht er sich Leser, die bei Platon und in den Upanischaden zu Hause sind. In Parerga und Paralipomena (1851), Bd. 2, Kap. 22, „Selbstdenken“, heißt es: „Lesen heißt mit einem fremden Kopfe, statt des eigenen, denken.“
+[^S]: Schopenhauer hielt seinen Kanon bewusst schmal. In der Vorrede zur ersten Auflage von Die Welt als Wille und Vorstellung (1819) setzt er als einzige Philosophie die gründliche Kenntnis Kants voraus; darüber hinaus wünscht er sich Leser, die bei Platon und in den Upanischaden zu Hause sind.
 
 [^5]: Nach Friedrich Nietzsche, Ecce homo (1888).

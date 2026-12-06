@@ -40,6 +40,6 @@ Düşünceleri bir “yoksa?” ile bitiyor.
 
 [^4]: Bob Dylan, “Ballad of a Thin Man” (Highway 61 Revisited, 1965).
 
-[^S]: Schopenhauer okuma alanını bilerek dar tuttu. İstenç ve Tasarım Olarak Dünya'nın (1819) birinci baskısının önsözünde, iyice bilinmesini şart koştuğu tek felsefe Kant'ınkidir; bunun ötesinde okurunun Platon'la ve Upanişadlar'la vakit geçirmiş olmasını umar. Parerga und Paralipomena'nın (1851) ikinci cildinde, 22. bölüm “Kendi Başına Düşünmek” içinde, okumanın kendi kafası yerine başkasının kafasıyla düşünmek olduğunu yazar.
+[^S]: Schopenhauer okuma alanını bilerek dar tuttu. İstenç ve Tasarım Olarak Dünya'nın (1819) birinci baskısının önsözünde, iyice bilinmesini şart koştuğu tek felsefe Kant'ınkidir; bunun ötesinde okurunun Platon'la ve Upanişadlar'la vakit geçirmiş olmasını umar.
 
 [^5]: Friedrich Nietzsche'den esinle, Ecce Homo (1888).
