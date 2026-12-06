@@ -47,7 +47,12 @@ const data = {
   stories: all.filter((p) => p.data.kind === 'story').map(toItem),
 };
 
+// Aphorisms: one at random per visit (chosen in the browser), linking to its place on the full list.
+import aphorismData from '../data/aphorisms.json';
+const aph = (aphorismData as Record<string, any>[]).map((a) => a[lang] ?? a.en);
+const aphHref = `${langs0(lang)}aphorisms/`;
 const description = t.description;
+function langs0(l: string) { return url(l === 'en' ? '' : `${l}/`); }
 const langs = (['en', 'de', 'tr'] as const).map((l) => ({ lang: l, href: url(l === 'en' ? '' : `${l}/`) }));
 // Build stamp on the home scripts and styles, so every publish reaches visitors without a stale cache.
 const build = Date.now().toString(36);
@@ -72,13 +77,13 @@ const h = (path: string) => url(`home/${path}?v=${build}`);
 </head>
 <body class="home">
 <header class="site-top">
-  <nav><a class="opt" href="#opinion">{t.opinion}</a><a class="opt" href="#articles">{t.articles}</a><a class="opt" href="#stories">{t.stories}</a><a class="opt" href={`${langs.find((l) => l.lang === lang)!.href}aphorisms/`}>{t.aphorisms}</a><a class="opt" href={`${langs.find((l) => l.lang === lang)!.href}configurations/`}>{t.configurations}</a><a class="opt" href={`${langs.find((l) => l.lang === lang)!.href}about/`}>{t.about}</a>
+  <nav><a class="opt" href="#opinion">{t.opinion}</a><a class="opt" href="#articles">{t.articles}</a><a class="opt" href="#stories">{t.stories}</a><a class="opt" href="#aphorisms">{t.aphorisms}</a><a class="opt" href={`${langs.find((l) => l.lang === lang)!.href}configurations/`}>{t.configurations}</a><a class="opt" href={`${langs.find((l) => l.lang === lang)!.href}about/`}>{t.about}</a>
     <span class="lang-switch" role="group" aria-label={t.language}>{langs.map((l) => <a href={l.href} hreflang={l.lang} lang={l.lang} aria-current={l.lang === lang ? 'true' : undefined}>{l.lang.toUpperCase()}</a>)}</span>
   </nav>
   <MobileMenu edge menu={t.menu} close={t.close} links={[
     { href: '#opinion', label: t.opinion }, { href: '#articles', label: t.articles },
     { href: '#stories', label: t.stories },
-    { href: `${langs.find((l) => l.lang === lang)!.href}aphorisms/`, label: t.aphorisms },
+    { href: '#aphorisms', label: t.aphorisms },
     { href: `${langs.find((l) => l.lang === lang)!.href}configurations/`, label: t.configurations },
     { href: `${langs.find((l) => l.lang === lang)!.href}about/`, label: t.about },
   ]} />
@@ -103,8 +108,15 @@ const h = (path: string) => url(`home/${path}?v=${build}`);
           <div class="toc" data-list="articles" data-style="contents"></div>
         </div>
         <div class="part" id="stories">
-          <div class="title-stage" data-cap="shared" data-pen={t.stories} role="img" aria-label={t.stories}></div>
+          <div class="title-stage" data-cap="shared" data-flap={t.stories} role="img" aria-label={t.stories}></div>
           <div class="toc" data-list="stories" data-style="contents"></div>
+        </div>
+        <div class="part" id="aphorisms">
+          <div class="title-stage" data-cap="shared" data-compress={t.aphorisms} role="img" aria-label={t.aphorisms}></div>
+          <div class="toc aph-toc">
+            <a class="toc-row aph-row" href={aphHref} data-aph><span class="toc-title"></span><span class="toc-leader"></span><span class="toc-meta"></span></a>
+            <a class="toc-row" href={aphHref}><span class="toc-title aph-all">{t.aphorismsTitle}</span><span class="toc-leader"></span><span class="toc-meta">{aph.length}</span></a>
+          </div>
         </div>
       </div>
     </div>
@@ -122,6 +134,16 @@ const h = (path: string) => url(`home/${path}?v=${build}`);
 <script is:inline src={h('motif.js')}></script>
 <script is:inline src={h('home.js')}></script>
 <script is:inline src={h('home-boot.js')}></script>
-<script is:inline src={h('pen.js')}></script>
+<script is:inline src={h('titles2.js')}></script>
+<script is:inline define:vars={{ aph, aphHref }}>
+  (function () {
+    var row = document.querySelector('[data-aph]'); if (!row || !aph.length) return;
+    var short = aph.map(function (a, k) { return k; }).filter(function (k) { return aph[k].length <= 110; });
+    var i = short[Math.floor(Math.random() * short.length)], n = String(i + 1).padStart(2, '0');
+    row.href = aphHref + '#a-' + n;
+    row.querySelector('.toc-title').textContent = aph[i];
+    row.querySelector('.toc-meta').textContent = '( ' + n + ' )';
+  })();
+</script>
 </body>
 </html>
