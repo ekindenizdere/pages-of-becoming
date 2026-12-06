@@ -17,7 +17,7 @@ Ne bir kedi kadar zarif, ne bir köpek kadar sadık.\
 Siyah oje sürer, ama mavi gökyüzünü bekler.
 
 Annesinin yemeklerine bayılır, babasının sesini duyunca sevinir.\
-Hep sahip olmak istediği abinin rolünü küçük kardeşi üstlenir.\
+Hep yukarıda aradığı abi aşağıdan yetişir: küçük kardeşi.\
 İşler hep istediği gibi gitmez, ama evrenden hep dilediğini alır.\
 Hiçbir yeteneği yok, ama pek çok şeyde iyi.\
 Ne asi, ne savaşçı.\
