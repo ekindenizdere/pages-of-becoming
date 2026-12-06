@@ -12,7 +12,7 @@ Kendisiyle görecek hesabı var, herkes kadar.\
 Ne erdem timsali, ne eğitimli bir haydut.[^1]\
 “İnciler ve domuzlar” ondan uzak;[^2] ne seçkinler sahip çıkar ona, ne ayaktakımı.\
 Ne Bay Darcy kadar gururlu, ne Jane kadar iyi huylu.[^3]\
-Ne Bay Jones kadar çok okumuş,[^4] ne Schopenhauer kadar az ve öz.[^S]\
+Ne Bay Jones gibi kitap kurdu,[^4] ne Schopenhauer gibi az ama öz okur.[^S]\
 Ne bir kedi kadar zarif, ne bir köpek kadar sadık.\
 Siyah oje sürer, ama mavi gökyüzünü bekler.
 
